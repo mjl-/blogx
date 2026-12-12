@@ -1,6 +1,6 @@
 module github.com/mjl-/blogx
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/dchest/cssmin v0.0.0-20151210170030-fb8d9b44afdc
@@ -10,7 +10,7 @@ require (
 	github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646
 	github.com/prometheus/client_golang v1.18.0
 	github.com/russross/blackfriday v1.6.0
-	golang.org/x/net v0.56.0
+	golang.org/x/net v0.65.0
 	golang.org/x/tools v0.46.0
 )
 
@@ -22,6 +22,6 @@ require (
 	github.com/prometheus/client_model v0.5.0 // indirect
 	github.com/prometheus/common v0.45.0 // indirect
 	github.com/prometheus/procfs v0.12.0 // indirect
-	golang.org/x/sys v0.46.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	google.golang.org/protobuf v1.31.0 // indirect
 )
