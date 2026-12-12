@@ -1,4 +1,4 @@
-module github.com/mjl-/blogx
+module xmjl.nl/blogx
 
 go 1.26.0
 
